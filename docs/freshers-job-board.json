@@ -1,78 +1,45 @@
 {
-  "refreshedAt": "2026-12-02T04:10:02Z",
+  "refreshedAt": "2026-12-03T04:09:53Z",
   "locationPriority": [
     "Kochi",
     "Thiruvananthapuram",
     "Bengaluru"
   ],
   "sourcesChecked": [
-    "Infopark page 1: 2 IT roles",
-    "Infopark page 2: 3 IT roles",
+    "Infopark page 1: 1 IT roles",
+    "Infopark page 2: 1 IT roles",
     "Technopark: 0 IT roles",
     "Bengaluru direct employer pages failed: 404 Client Error: Not Found for url: https://jobs.lever.co/Sprinto/c325db0c-2182-4751-85c2-4adfee69a6ce",
     "Naukri verified pages: 0 IT roles"
   ],
   "jobs": [
     {
-      "company": "Cascade Revenue Management Pvt. Ltd",
-      "role": "Junior Medical Coder/ Medical Coder (Lab / Pathology Coding)",
+      "company": "Tech Mahindra",
+      "role": "Oracle Fusion SCM :Required Experience : 7-to 10 Years",
       "location": "Kochi",
-      "posted": "01-12-2026",
-      "apply_by": "2026-12-31",
-      "level": "Junior",
+      "posted": "02-12-2026",
+      "apply_by": "2027-01-02",
+      "level": "Early career",
+      "source": "Infopark page 2",
+      "note": "Verified from Infopark public jobs page 2.",
+      "url": "https://infopark.in/company-jobs/details/569/27127"
+    },
+    {
+      "company": "Mozilor Technologies Pvt. Ltd.",
+      "role": "Legal Associate",
+      "location": "Kochi",
+      "posted": "03-12-2026",
+      "apply_by": "2026-12-04",
+      "level": "Early career",
       "source": "Infopark page 1",
       "note": "Verified from Infopark public jobs page 1.",
-      "url": "https://infopark.in/company-jobs/details/138/27114"
-    },
-    {
-      "company": "Valoriz Digital Pvt. Ltd.",
-      "role": "Business Analyst Intern",
-      "location": "Kochi",
-      "posted": "30-11-2026",
-      "apply_by": "2026-12-02",
-      "level": "Internship",
-      "source": "Infopark page 2",
-      "note": "Verified from Infopark public jobs page 2.",
-      "url": "https://infopark.in/company-jobs/details/410/27099"
-    },
-    {
-      "company": "Valoriz Digital Pvt. Ltd.",
-      "role": "Full Stack Developer Intern",
-      "location": "Kochi",
-      "posted": "30-11-2026",
-      "apply_by": "2026-12-02",
-      "level": "Internship",
-      "source": "Infopark page 2",
-      "note": "Verified from Infopark public jobs page 2.",
-      "url": "https://infopark.in/company-jobs/details/410/27098"
-    },
-    {
-      "company": "Tranzmeo",
-      "role": "Junior Software Engineer Intern- AI ML",
-      "location": "Kochi",
-      "posted": "30-11-2026",
-      "apply_by": "2026-12-06",
-      "level": "Internship",
-      "source": "Infopark page 1",
-      "note": "Verified from Infopark public jobs page 1.",
-      "url": "https://infopark.in/company-jobs/details/157/27105"
-    },
-    {
-      "company": "Tamcherry Technologies Private Limited",
-      "role": "IT Recruitment Intern",
-      "location": "Kochi",
-      "posted": "30-11-2026",
-      "apply_by": "2026-12-14",
-      "level": "Internship",
-      "source": "Infopark page 2",
-      "note": "Verified from Infopark public jobs page 2.",
-      "url": "https://infopark.in/company-jobs/details/391/27093"
+      "url": "https://infopark.in/company-jobs/details/333/27151"
     },
     {
       "company": "Technopark public careers",
       "role": "Coverage check only",
       "location": "Watchlist",
-      "posted": "2026-12-02",
+      "posted": "2026-12-03",
       "apply_by": "n/a",
       "level": "Source status",
       "source": "Technopark",
@@ -83,7 +50,7 @@
       "company": "Broader web search",
       "role": "Coverage check only",
       "location": "Watchlist",
-      "posted": "2026-12-02",
+      "posted": "2026-12-03",
       "apply_by": "n/a",
       "level": "Source status",
       "source": "Web search",
@@ -94,11 +61,11 @@
       "company": "Run notes",
       "role": "Source coverage summary",
       "location": "Watchlist",
-      "posted": "2026-12-02",
+      "posted": "2026-12-03",
       "apply_by": "n/a",
       "level": "Source status",
       "source": "Automation",
-      "note": "Infopark page 1: 2 IT roles | Infopark page 2: 3 IT roles | Technopark: 0 IT roles | Bengaluru direct employer pages failed: 404 Client Error: Not Found for url: https://jobs.lever.co/Sprinto/c325db0c-2182-4751-85c2-4adfee69a6ce | Naukri verified pages: 0 IT roles",
+      "note": "Infopark page 1: 1 IT roles | Infopark page 2: 1 IT roles | Technopark: 0 IT roles | Bengaluru direct employer pages failed: 404 Client Error: Not Found for url: https://jobs.lever.co/Sprinto/c325db0c-2182-4751-85c2-4adfee69a6ce | Naukri verified pages: 0 IT roles",
       "url": "https://infopark.in/companies-job"
     }
   ]
