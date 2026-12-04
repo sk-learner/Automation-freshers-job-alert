@@ -1,5 +1,5 @@
 {
-  "refreshedAt": "2026-12-04T05:28:59Z",
+  "refreshedAt": "2026-12-04T14:03:43Z",
   "locationPriority": [
     "Kochi",
     "Thiruvananthapuram",
@@ -7,7 +7,7 @@
   ],
   "sourcesChecked": [
     "Infopark page 1: 2 IT roles",
-    "Infopark page 2: 1 IT roles",
+    "Infopark page 2: 3 IT roles",
     "Technopark: 0 IT roles",
     "Bengaluru direct employer pages failed: 404 Client Error: Not Found for url: https://jobs.lever.co/Sprinto/c325db0c-2182-4751-85c2-4adfee69a6ce",
     "Naukri verified pages: 0 IT roles"
@@ -20,8 +20,8 @@
       "posted": "03-12-2026",
       "apply_by": "2026-12-11",
       "level": "Junior",
-      "source": "Infopark page 1",
-      "note": "Verified from Infopark public jobs page 1.",
+      "source": "Infopark page 2",
+      "note": "Verified from Infopark public jobs page 2.",
       "url": "https://infopark.in/company-jobs/details/383/27175"
     },
     {
@@ -42,9 +42,31 @@
       "posted": "04-12-2026",
       "apply_by": "2026-12-05",
       "level": "Early career",
+      "source": "Infopark page 2",
+      "note": "Verified from Infopark public jobs page 2.",
+      "url": "https://infopark.in/company-jobs/details/333/27183"
+    },
+    {
+      "company": "Paoyaila Animation Studios LLP",
+      "role": "Dental Doctor \u2013 Medical Game Consultant Intern",
+      "location": "Kochi",
+      "posted": "04-12-2026",
+      "apply_by": "2026-12-15",
+      "level": "Internship",
       "source": "Infopark page 1",
       "note": "Verified from Infopark public jobs page 1.",
-      "url": "https://infopark.in/company-jobs/details/333/27183"
+      "url": "https://infopark.in/company-jobs/details/476/27195"
+    },
+    {
+      "company": "Advenser Engineering Services Private Limited",
+      "role": "Junior Engineer\u2013 Rebar Detailing",
+      "location": "Kochi",
+      "posted": "04-12-2026",
+      "apply_by": "2027-01-30",
+      "level": "Junior",
+      "source": "Infopark page 1",
+      "note": "Verified from Infopark public jobs page 1.",
+      "url": "https://infopark.in/company-jobs/details/107/27191"
     },
     {
       "company": "Technopark public careers",
@@ -76,7 +98,7 @@
       "apply_by": "n/a",
       "level": "Source status",
       "source": "Automation",
-      "note": "Infopark page 1: 2 IT roles | Infopark page 2: 1 IT roles | Technopark: 0 IT roles | Bengaluru direct employer pages failed: 404 Client Error: Not Found for url: https://jobs.lever.co/Sprinto/c325db0c-2182-4751-85c2-4adfee69a6ce | Naukri verified pages: 0 IT roles",
+      "note": "Infopark page 1: 2 IT roles | Infopark page 2: 3 IT roles | Technopark: 0 IT roles | Bengaluru direct employer pages failed: 404 Client Error: Not Found for url: https://jobs.lever.co/Sprinto/c325db0c-2182-4751-85c2-4adfee69a6ce | Naukri verified pages: 0 IT roles",
       "url": "https://infopark.in/companies-job"
     }
   ]
