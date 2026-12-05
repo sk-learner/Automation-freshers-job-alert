@@ -1,13 +1,13 @@
 {
-  "refreshedAt": "2026-12-04T22:07:12Z",
+  "refreshedAt": "2026-12-05T03:45:27Z",
   "locationPriority": [
     "Kochi",
     "Thiruvananthapuram",
     "Bengaluru"
   ],
   "sourcesChecked": [
-    "Infopark page 1: 3 IT roles",
-    "Infopark page 2: 2 IT roles",
+    "Infopark page 1: 1 IT roles",
+    "Infopark page 2: 4 IT roles",
     "Technopark: 0 IT roles",
     "Bengaluru direct employer pages failed: 404 Client Error: Not Found for url: https://jobs.lever.co/Sprinto/c325db0c-2182-4751-85c2-4adfee69a6ce",
     "Naukri verified pages: 0 IT roles"
@@ -36,25 +36,14 @@
       "url": "https://infopark.in/company-jobs/details/39/27167"
     },
     {
-      "company": "Mozilor Technologies Pvt. Ltd.",
-      "role": "Legal Associate",
-      "location": "Kochi",
-      "posted": "04-12-2026",
-      "apply_by": "2026-12-05",
-      "level": "Early career",
-      "source": "Infopark page 1",
-      "note": "Verified from Infopark public jobs page 1.",
-      "url": "https://infopark.in/company-jobs/details/333/27183"
-    },
-    {
       "company": "Paoyaila Animation Studios LLP",
       "role": "Dental Doctor \u2013 Medical Game Consultant Intern",
       "location": "Kochi",
       "posted": "04-12-2026",
       "apply_by": "2026-12-15",
       "level": "Internship",
-      "source": "Infopark page 1",
-      "note": "Verified from Infopark public jobs page 1.",
+      "source": "Infopark page 2",
+      "note": "Verified from Infopark public jobs page 2.",
       "url": "https://infopark.in/company-jobs/details/476/27195"
     },
     {
@@ -64,15 +53,26 @@
       "posted": "04-12-2026",
       "apply_by": "2027-01-30",
       "level": "Junior",
+      "source": "Infopark page 2",
+      "note": "Verified from Infopark public jobs page 2.",
+      "url": "https://infopark.in/company-jobs/details/107/27191"
+    },
+    {
+      "company": "Mozilor Technologies Pvt. Ltd.",
+      "role": "Legal Associate",
+      "location": "Kochi",
+      "posted": "05-12-2026",
+      "apply_by": "2026-12-06",
+      "level": "Early career",
       "source": "Infopark page 1",
       "note": "Verified from Infopark public jobs page 1.",
-      "url": "https://infopark.in/company-jobs/details/107/27191"
+      "url": "https://infopark.in/company-jobs/details/333/27211"
     },
     {
       "company": "Technopark public careers",
       "role": "Coverage check only",
       "location": "Watchlist",
-      "posted": "2026-12-04",
+      "posted": "2026-12-05",
       "apply_by": "n/a",
       "level": "Source status",
       "source": "Technopark",
@@ -83,7 +83,7 @@
       "company": "Broader web search",
       "role": "Coverage check only",
       "location": "Watchlist",
-      "posted": "2026-12-04",
+      "posted": "2026-12-05",
       "apply_by": "n/a",
       "level": "Source status",
       "source": "Web search",
@@ -94,11 +94,11 @@
       "company": "Run notes",
       "role": "Source coverage summary",
       "location": "Watchlist",
-      "posted": "2026-12-04",
+      "posted": "2026-12-05",
       "apply_by": "n/a",
       "level": "Source status",
       "source": "Automation",
-      "note": "Infopark page 1: 3 IT roles | Infopark page 2: 2 IT roles | Technopark: 0 IT roles | Bengaluru direct employer pages failed: 404 Client Error: Not Found for url: https://jobs.lever.co/Sprinto/c325db0c-2182-4751-85c2-4adfee69a6ce | Naukri verified pages: 0 IT roles",
+      "note": "Infopark page 1: 1 IT roles | Infopark page 2: 4 IT roles | Technopark: 0 IT roles | Bengaluru direct employer pages failed: 404 Client Error: Not Found for url: https://jobs.lever.co/Sprinto/c325db0c-2182-4751-85c2-4adfee69a6ce | Naukri verified pages: 0 IT roles",
       "url": "https://infopark.in/companies-job"
     }
   ]
