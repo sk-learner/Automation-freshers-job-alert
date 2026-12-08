@@ -1,13 +1,13 @@
 {
-  "refreshedAt": "2026-12-08T00:42:53Z",
+  "refreshedAt": "2026-12-08T11:44:14Z",
   "locationPriority": [
     "Kochi",
     "Thiruvananthapuram",
     "Bengaluru"
   ],
   "sourcesChecked": [
-    "Infopark page 1 failed: 404 Client Error: Not Found for url: https://infopark.in/companies-job",
-    "Infopark page 2 failed: 404 Client Error: Not Found for url: https://infopark.in/companies-job?page=2",
+    "Infopark page 1: 0 IT roles",
+    "Infopark page 2: 0 IT roles",
     "Technopark: 0 IT roles",
     "Bengaluru direct employer pages failed: 404 Client Error: Not Found for url: https://jobs.lever.co/Sprinto/c325db0c-2182-4751-85c2-4adfee69a6ce",
     "Naukri verified pages: 0 IT roles"
@@ -43,7 +43,7 @@
       "apply_by": "n/a",
       "level": "Source status",
       "source": "Automation",
-      "note": "Infopark page 1 failed: 404 Client Error: Not Found for url: https://infopark.in/companies-job | Infopark page 2 failed: 404 Client Error: Not Found for url: https://infopark.in/companies-job?page=2 | Technopark: 0 IT roles | Bengaluru direct employer pages failed: 404 Client Error: Not Found for url: https://jobs.lever.co/Sprinto/c325db0c-2182-4751-85c2-4adfee69a6ce | Naukri verified pages: 0 IT roles",
+      "note": "Infopark page 1: 0 IT roles | Infopark page 2: 0 IT roles | Technopark: 0 IT roles | Bengaluru direct employer pages failed: 404 Client Error: Not Found for url: https://jobs.lever.co/Sprinto/c325db0c-2182-4751-85c2-4adfee69a6ce | Naukri verified pages: 0 IT roles",
       "url": "https://infopark.in/companies-job"
     }
   ]
